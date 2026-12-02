@@ -60,10 +60,10 @@
           "builder": "@angular-devkit/build-angular:dev-server",
           "configurations": {
             "production": {
-              "browserTarget": "fantasyfootballapp:build:production"
+              "buildTarget": "fantasyfootballapp:build:production"
             },
             "development": {
-              "browserTarget": "fantasyfootballapp:build:development"
+              "buildTarget": "fantasyfootballapp:build:development"
             }
           },
           "defaultConfiguration": "development"
@@ -71,7 +71,7 @@
         "extract-i18n": {
           "builder": "@angular-devkit/build-angular:extract-i18n",
           "options": {
-            "browserTarget": "fantasyfootballapp:build"
+            "buildTarget": "fantasyfootballapp:build"
           }
         },
         "test": {
