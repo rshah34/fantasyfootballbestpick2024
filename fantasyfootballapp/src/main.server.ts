@@ -1,2 +1,4 @@
+import { platformServer } from '@angular/platform-server';
+import { AppServerModule } from './app/app.module.server';
 
-export { AppServerModule } from './app/app.module.server';
+export default () => platformServer().bootstrapModule(AppServerModule);
