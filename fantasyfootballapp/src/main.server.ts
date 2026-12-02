@@ -1,4 +1,8 @@
-import { platformServer } from '@angular/platform-server';
-import { AppServerModule } from './app/app.module.server';
+import { BootstrapContext, bootstrapApplication } from '@angular/platform-browser';
+import { AppComponent } from './app/app.component';
+import { config } from './app/app.config.server';
 
-export default () => platformServer().bootstrapModule(AppServerModule);
+const bootstrap = (context: BootstrapContext) =>
+  bootstrapApplication(AppComponent, config, context);
+
+export default bootstrap;
